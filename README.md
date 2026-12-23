@@ -1,8 +1,6 @@
 # QuantumReady Security
 
 **Offline-first Post-Quantum Cryptography (PQC) Readiness Assessment & CBOM Auditing.**
-
-> *"We run offline
 Most organizations still rely on RSA, ECC, and legacy hashing (MD5/SHA-1) without knowing where they live in their codebase. Waiting for large-scale quantum computers creates **Harvest Now, Decrypt Later (HNDL)** risk today.
 
 **QuantumReady Security** helps small businesses, SaaS teams, and engineering leaders map their cryptographic footprint **100% offline**—zero source code ever leaves the local environment.
